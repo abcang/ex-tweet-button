@@ -1,6 +1,5 @@
 "use strict";
 
-/* eslint-disable @typescript-eslint/no-var-requires */
 const CopyWebpackPlugin = require("copy-webpack-plugin");
 
 const PATHS = require("./paths");

@@ -1,6 +1,5 @@
 "use strict";
 
-/* eslint-disable @typescript-eslint/no-var-requires */
 const { merge } = require("webpack-merge");
 
 const common = require("./webpack.common.js");
@@ -12,7 +11,6 @@ const config = (env, argv) =>
     entry: {
       background: PATHS.src + "/background.ts",
     },
-    // eslint-disable-next-line @typescript-eslint/no-unsafe-member-access
     devtool: argv.mode === "production" ? false : "source-map",
   });
 
